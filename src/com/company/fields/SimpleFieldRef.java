@@ -10,7 +10,7 @@ public class SimpleFieldRef extends FieldRef {
 
     /**
      * Constructeur qui initialise un champ simple.
-     *
+     * 
      * @param field Le champ Java reflété.
      */
     public SimpleFieldRef(Field field) {
@@ -26,7 +26,7 @@ public class SimpleFieldRef extends FieldRef {
      */
     @Override
     public String toJson(Object instance) throws IllegalAccessException {
-        // Vérifie si le champ est marqué comme ignoré (annotation @Ignored)
+        // Vérifie si le champ est marqué comme ignoré  (annotation @Ignored)
         if (isIgnored()) return "";
 
         // Récupère la valeur du champ à partir de l'instance fournie
