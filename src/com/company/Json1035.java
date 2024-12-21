@@ -41,7 +41,7 @@ public class Json1035 {
 
         // Nettoyer la chaîne JSON pour retirer les accolades externes
         json = json.trim();
-        if (json.startsWith("{")) {
+        if ( json.startsWith("{") ) {
             json = json.substring(1);
         }
         if (json.endsWith("}")) {
