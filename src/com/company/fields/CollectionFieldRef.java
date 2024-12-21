@@ -31,7 +31,7 @@ public class CollectionFieldRef extends FieldRef {
         if (collection.getClass().isArray()) {
             // Gérer les tableaux
             int length = Array.getLength(collection);
-            for (int i = 0; i < length; i++) {
+            for ( int i = 0; i < length; i++ ) {
                 Object element = Array.get(collection, i);
                 json.append(serializeElement(element));
                 if (i < length - 1) {
